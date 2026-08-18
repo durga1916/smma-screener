@@ -5,7 +5,7 @@ Live NSE stock screener with SMMA crossover detection and XGBoost ML predictions
 ## Features
 
 * **Live Market Scanning**: Scans 2,400+ NSE stocks in real time during trading hours.
-* **Smart Filters**: Automatically selects stocks priced ₹30–₹500 with over 10 Lakhs combined Bid/Ask volume.
+* **Smart Filters**: Automatically selects stocks priced ₹30–₹500 with over 10 Lakhs combined Bid Ask volume.
 * **Crossover Detection**: Tracks precise SMMA 20 vs. SMMA 120 indicators to spot potential trend entries.
 * **AI Profit Scoring**: Uses an XGBoost ML model to predict trade success probabilities across 5m, 20m, and 60m windows.
 * **Real-time Dashboard**: Interactive live web interface built with Flask and WebSockets.
