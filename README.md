@@ -3,15 +3,13 @@
 Live NSE stock screener with SMMA crossover detection and XGBoost ML predictions.
 
 ## Features
-- Real-time NSE stock screening (2,488 stocks)
-- LTP filter between 30 and 500 rupees
-- Bid and Ask quantity filter above 10 lakhs
-- SMMA 20 and SMMA 120 crossover detection
-- XGBoost ML model predicts trade profitability
-- ETQ windows for 5 minutes, 20 minutes and 60 minutes
-- Live auto-refreshing dashboard
-- Angel One SmartAPI integration
-- Simulation mode for testing without broker
+
+* **Live Market Scanning**: Scans 2,400+ NSE stocks in real time during trading hours.
+* **Smart Filters**: Automatically selects stocks priced ₹30–₹500 with over 10 Lakhs combined Bid/Ask volume.
+* **Crossover Detection**: Tracks precise SMMA 20 vs. SMMA 120 indicators to spot potential trend entries.
+* **AI Profit Scoring**: Uses an XGBoost ML model to predict trade success probabilities across 5m, 20m, and 60m windows.
+* **Real-time Dashboard**: Interactive live web interface built with Flask and WebSockets.
+* **Dual Execution Modes**: Supports live trading via Angel One SmartAPI as well as offline simulation testing
 
 ## How to Run
 
